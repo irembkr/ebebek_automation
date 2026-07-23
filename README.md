@@ -89,3 +89,5 @@ The project minimizes flaky tests by:
 - Waiting for page navigation and element visibility before interacting
 - Following the Page Object Model (POM) design pattern to keep tests maintainable
 - Avoiding unnecessary hard-coded timeouts
+
+Final submission.
