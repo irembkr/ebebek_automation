@@ -1,0 +1,3 @@
+email,password,errorMessage
+bakirirem@hotmail.com,123123,Kullanıcı adı veya parolanız hatalıdır
+bakirirem@hotmail.com,,Bu alan gereklidir
