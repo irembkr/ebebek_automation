@@ -89,3 +89,16 @@ The project minimizes flaky tests by:
 - Waiting for page navigation and element visibility before interacting
 - Following the Page Object Model (POM) design pattern to keep tests maintainable
 - Avoiding unnecessary hard-coded timeouts
+
+
+## Bonus
+
+### GitHub Actions
+A GitHub Actions workflow has been added under `.github/workflows/` to run the test suite automatically on every push and pull request.
+
+### Docker
+A Dockerfile is included to allow running the project in a containerized environment.
+
+Build:
+```bash
+docker build -t ebebek-automation .
